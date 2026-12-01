@@ -1,0 +1,447 @@
+{
+  "meta": {
+    "title": {
+      "en": "Gama — Independent Software Developer",
+      "id": "Gama — Software Developer Independen"
+    },
+    "description": {
+      "en": "Gama is an independent software developer building thoughtful, reliable digital solutions for real business problems.",
+      "id": "Gama adalah software developer independen yang membangun solusi digital andal untuk kebutuhan bisnis nyata."
+    }
+  },
+  "brand": {
+    "name": "GAMA",
+    "tile": "assets/logo-tile.png",
+    "mark": "assets/logo.png",
+    "favicon": "assets/favicon.png"
+  },
+  "nav": {
+    "links": [
+      { "href": "#about", "label": { "en": "About", "id": "Tentang" } },
+      { "href": "#expertise", "label": { "en": "Expertise", "id": "Keahlian" } },
+      { "href": "#projects", "label": { "en": "Projects", "id": "Proyek" } },
+      { "href": "#experience", "label": { "en": "Experience", "id": "Pengalaman" } },
+      { "href": "#contact", "label": { "en": "Contact", "id": "Kontak" } }
+    ],
+    "cta": { "href": "#contact", "label": { "en": "Let’s talk", "id": "Mari bicara" } }
+  },
+  "hero": {
+    "status": { "en": "AVAILABLE FOR SELECT PROJECTS", "id": "TERSEDIA UNTUK PROYEK PILIHAN" },
+    "title": {
+      "en": "Building digital<br>experiences &amp; software<br><span>that matter.</span>",
+      "id": "Membangun pengalaman<br>digital dan software<br><span>yang bermakna.</span>"
+    },
+    "lede": {
+      "en": "I’m Gama — an independent software developer with 5+ years of experience turning complex ideas into reliable, scalable digital solutions.",
+      "id": "Saya Gama — software developer independen dengan pengalaman lebih dari 5 tahun mengubah gagasan kompleks menjadi solusi digital yang andal dan siap berkembang."
+    },
+    "primary": {
+      "href": "#projects",
+      "label": { "en": "Explore my work", "id": "Lihat karya saya" }
+    },
+    "secondary": {
+      "href": "#contact",
+      "label": { "en": "Let’s work together", "id": "Mari bekerja sama" }
+    },
+    "stats": [
+      { "value": "05", "suffix": "+", "label": { "en": "YEARS BUILDING", "id": "TAHUN BERKARYA" } },
+      { "icon": "◎", "label": { "en": "INDONESIA · WORLDWIDE", "id": "INDONESIA · SELURUH DUNIA" } }
+    ],
+    "scroll": { "en": "SCROLL TO EXPLORE", "id": "GULIR UNTUK MELIHAT" },
+    "art": {
+      "index": "FIG. 01",
+      "indexNote": "FORM / FUNCTION",
+      "caption": "THOUGHTFUL SYSTEMS<br>BUILT TO LAST",
+      "coordinate": "06°12' S&nbsp; 106°49' E",
+      "chips": [
+        { "en": "Laravel / API", "id": "Laravel / API" },
+        { "en": "99.9% uptime", "id": "99.9% uptime" }
+      ]
+    }
+  },
+  "marquee": [
+    { "en": "STRATEGY", "id": "STRATEGI" },
+    { "en": "ENGINEERING", "id": "REKAYASA" },
+    { "en": "DELIVERY", "id": "PENGIRIMAN" },
+    { "en": "ARCHITECTURE", "id": "ARSITEKTUR" },
+    { "en": "AUTOMATION", "id": "OTOMATISASI" },
+    { "en": "PRODUCT", "id": "PRODUK" }
+  ],
+  "intro": {
+    "eyebrow": { "en": "INDEPENDENT BY DESIGN", "id": "INDEPENDEN DENGAN DESAIN" },
+    "statement": {
+      "en": "Good software makes complex work <em>feel simple.</em>",
+      "id": "Software yang baik membuat pekerjaan rumit <em>terasa sederhana.</em>"
+    },
+    "side": { "en": "STRATEGY / ENGINEERING / DELIVERY", "id": "STRATEGI / REKAYASA / PENGIRIMAN" }
+  },
+  "about": {
+    "kicker": {
+      "index": "01",
+      "label": { "en": "ABOUT", "id": "TENTANG" },
+      "note": { "en": "THE PERSON BEHIND THE PRODUCT", "id": "MENGENAL SOSOK DI BALIK PRODUK" }
+    },
+    "title": {
+      "en": "More than<br>just writing<br><span>code.</span>",
+      "id": "Lebih dari<br>sekadar menulis<br><span>kode.</span>"
+    },
+    "lead": {
+      "en": "Great software starts with understanding the work it needs to do.",
+      "id": "Software yang baik berawal dari memahami kebutuhan yang harus diselesaikan."
+    },
+    "paragraphs": [
+      {
+        "en": "I help businesses turn ideas and operational challenges into practical, scalable, maintainable software. My work spans product planning, architecture, frontend and backend development, and deployment.",
+        "id": "Saya membantu bisnis mengubah ide dan tantangan operasional menjadi software yang praktis, mudah dikembangkan, dan mudah dirawat. Cakupan kerja saya meliputi perencanaan produk, arsitektur, pengembangan frontend dan backend, hingga deployment."
+      },
+      {
+        "en": "Over the past 5+ years, I’ve worked across business applications and digital products, translating complicated requirements into clear systems people can rely on.",
+        "id": "Selama lebih dari 5 tahun, saya mengerjakan aplikasi bisnis dan produk digital, menerjemahkan kebutuhan yang rumit menjadi sistem yang jelas dan dapat diandalkan."
+      }
+    ],
+    "principles": [
+      {
+        "title": { "en": "Understand first", "id": "Pahami lebih dulu" },
+        "text": { "en": "Learn the business before choosing the tools.", "id": "Kenali bisnisnya sebelum memilih teknologi." }
+      },
+      {
+        "title": { "en": "Build with intention", "id": "Bangun dengan tujuan" },
+        "text": { "en": "Favor clarity, resilience, and useful detail.", "id": "Utamakan kejelasan, ketahanan, dan detail yang berguna." }
+      },
+      {
+        "title": { "en": "Deliver the whole thing", "id": "Tuntaskan sampai siap digunakan" },
+        "text": { "en": "Take good ideas through launch and beyond.", "id": "Dampingi gagasan baik hingga rilis dan seterusnya." }
+      }
+    ],
+    "stamp": { "en": "INDEPENDENT", "id": "INDEPENDEN" }
+  },
+  "expertise": {
+    "kicker": {
+      "index": "02",
+      "label": { "en": "EXPERTISE", "id": "KEAHLIAN" },
+      "note": { "en": "CAPABILITIES", "id": "KEMAMPUAN" }
+    },
+    "title": {
+      "en": "What I bring<br>to the <span>table.</span>",
+      "id": "Hal yang bisa<br>saya <span>kerjakan.</span>"
+    },
+    "intro": {
+      "en": "Practical engineering, shaped around your business goals and the people who use your software.",
+      "id": "Rekayasa software yang berangkat dari tujuan bisnis dan kebutuhan orang yang menggunakannya."
+    },
+    "services": [
+      {
+        "icon": "⌘",
+        "title": { "en": "Custom web applications", "id": "Pengembangan aplikasi web" },
+        "text": { "en": "Business platforms, internal tools, dashboards, and SaaS products built around the way your team works.", "id": "Platform bisnis, perangkat internal, dashboard, dan produk SaaS yang mengikuti cara kerja tim Anda." },
+        "tags": { "en": "BUSINESS APPS <i>·</i> SAAS <i>·</i> DASHBOARDS", "id": "APLIKASI BISNIS <i>·</i> SAAS <i>·</i> DASHBOARD" }
+      },
+      {
+        "icon": "⌁",
+        "title": { "en": "Backend engineering", "id": "Rekayasa backend" },
+        "text": { "en": "Dependable APIs, data models, and integrations that keep applications secure and responsive.", "id": "API, model data, dan integrasi yang andal untuk menjaga aplikasi tetap aman dan responsif." },
+        "tags": { "en": "APIS <i>·</i> DATA <i>·</i> INTEGRATION", "id": "API <i>·</i> DATA <i>·</i> INTEGRASI" }
+      },
+      {
+        "icon": "◫",
+        "title": { "en": "Frontend development", "id": "Pengembangan frontend" },
+        "text": { "en": "Responsive, accessible interfaces that make complex workflows straightforward to use.", "id": "Antarmuka responsif dan aksesibel yang membuat alur kerja rumit lebih mudah digunakan." },
+        "tags": { "en": "WEB APPS <i>·</i> UI <i>·</i> ACCESSIBILITY", "id": "APLIKASI WEB <i>·</i> UI <i>·</i> AKSESIBILITAS" }
+      },
+      {
+        "icon": "⌬",
+        "title": { "en": "System architecture", "id": "Arsitektur sistem" },
+        "text": { "en": "Technical planning, system workflows, and database design built to support change and growth.", "id": "Perencanaan teknis, alur sistem, dan desain basis data untuk mendukung perubahan dan pertumbuhan." },
+        "tags": { "en": "ARCHITECTURE <i>·</i> DATABASES", "id": "ARSITEKTUR <i>·</i> BASIS DATA" }
+      },
+      {
+        "icon": "↗",
+        "title": { "en": "DevOps &amp; deployment", "id": "DevOps &amp; deployment" },
+        "text": { "en": "Containerized deployments and reliable server setups that take your product into production.", "id": "Deployment berbasis container dan konfigurasi server andal untuk membawa produk ke produksi." },
+        "tags": { "en": "DOCKER <i>·</i> LINUX <i>·</i> CI/CD", "id": "DOCKER <i>·</i> LINUX <i>·</i> CI/CD" }
+      },
+      {
+        "icon": "⤳",
+        "title": { "en": "Business automation", "id": "Otomatisasi bisnis" },
+        "text": { "en": "Connected tools and automated workflows that reduce repetitive work and improve operations.", "id": "Integrasi alat dan alur kerja otomatis untuk mengurangi pekerjaan berulang dan meningkatkan efisiensi." },
+        "tags": { "en": "WORKFLOWS <i>·</i> AUTOMATION", "id": "ALUR KERJA <i>·</i> OTOMATISASI" }
+      }
+    ]
+  },
+  "projects": {
+    "kicker": {
+      "index": "03",
+      "label": { "en": "SELECTED WORK", "id": "PROYEK PILIHAN" },
+      "note": { "en": "PROJECTS", "id": "PROYEK" }
+    },
+    "title": {
+      "en": "Work with<br><span>purpose.</span>",
+      "id": "Karya dengan<br><span>tujuan.</span>"
+    },
+    "intro": {
+      "en": "A selection of project types and solutions. Case study details are placeholders pending verified project information.",
+      "id": "Pilihan jenis proyek dan solusi. Detail studi kasus ini masih berupa placeholder dan perlu diverifikasi."
+    },
+    "noteLabel": { "en": "NOTE", "id": "CATATAN" },
+    "note": {
+      "en": "Project examples are editable placeholders. Names, descriptions, and technologies require verification before publication.",
+      "id": "Contoh proyek ini adalah placeholder yang dapat diedit. Nama, deskripsi, dan teknologi perlu diverifikasi sebelum dipublikasikan."
+    },
+    "modal": {
+      "type": { "en": "PROJECT TYPE", "id": "JENIS PROYEK" },
+      "technology": { "en": "TECHNOLOGY", "id": "TEKNOLOGI" },
+      "details": { "en": "DETAILS", "id": "DETAIL" },
+      "placeholder": { "en": "Placeholder concept — project facts require verification.", "id": "Konsep placeholder — detail proyek perlu diverifikasi." }
+    },
+    "items": [
+      {
+        "id": "enterprise",
+        "layout": "large",
+        "category": { "en": "ENTERPRISE SOFTWARE", "id": "SOFTWARE PERUSAHAAN" },
+        "title": { "en": "Enterprise Management System", "id": "Sistem Manajemen Perusahaan" },
+        "text": { "en": "Business management platform for organizing operational workflows and day-to-day work.", "id": "Platform manajemen bisnis untuk menata alur operasional dan pekerjaan sehari-hari." },
+        "detail": { "en": "A business management platform concept for streamlining operational workflows and supporting organizational efficiency.", "id": "Konsep platform manajemen bisnis untuk menyederhanakan alur operasional dan mendukung efisiensi organisasi." },
+        "type": { "en": "Business management application", "id": "Aplikasi manajemen bisnis" },
+        "tech": ["Laravel", "React", "PostgreSQL"],
+        "visual": {
+          "type": "dashboard",
+          "topLeft": { "en": "OVERVIEW / 01", "id": "RINGKASAN / 01" },
+          "topRight": { "en": "● LIVE SYSTEM", "id": "● SISTEM AKTIF" },
+          "label": { "en": "SYSTEM / 001", "id": "SISTEM / 001" }
+        }
+      },
+      {
+        "id": "land",
+        "layout": "default",
+        "category": { "en": "GIS / BUSINESS APPLICATION", "id": "GIS / APLIKASI BISNIS" },
+        "title": { "en": "Land Management System", "id": "Sistem Manajemen Lahan" },
+        "text": { "en": "Spatial data and land asset management for clearer, more connected operations.", "id": "Pengelolaan data spasial dan aset lahan untuk operasional yang lebih terhubung." },
+        "detail": { "en": "A geographic information system concept for managing land assets, spatial data, mapping, and related operations.", "id": "Konsep sistem informasi geografis untuk mengelola aset lahan, data spasial, pemetaan, dan operasional terkait." },
+        "type": { "en": "Geographic information system", "id": "Sistem informasi geografis" },
+        "tech": ["Vue.js", "Python", "PostGIS"],
+        "visual": { "type": "map", "label": { "en": "FIELD / 002", "id": "MEDAN / 002" } }
+      },
+      {
+        "id": "saas",
+        "layout": "default",
+        "category": { "en": "SAAS DEVELOPMENT", "id": "PENGEMBANGAN SAAS" },
+        "title": { "en": "SaaS Business Platform", "id": "Platform Bisnis SaaS" },
+        "text": { "en": "Multi-tenant platform concept designed for organizations and centralized administration.", "id": "Konsep platform multi-tenant untuk organisasi dengan administrasi terpusat." },
+        "detail": { "en": "A multi-tenant business platform concept designed to support organizations with centralized administration and scalable architecture.", "id": "Konsep platform bisnis multi-tenant untuk mendukung organisasi dengan administrasi terpusat dan arsitektur yang mudah dikembangkan." },
+        "type": { "en": "Multi-tenant SaaS platform", "id": "Platform SaaS multi-tenant" },
+        "tech": ["Next.js", "Node.js", "MySQL"],
+        "visual": {
+          "type": "saas",
+          "bar": { "en": "workspace / overview", "id": "ruang kerja / ringkasan" },
+          "greeting": { "en": "Good morning, team.", "id": "Selamat pagi, tim." },
+          "label": { "en": "PLATFORM / 003", "id": "PLATFORM / 003" }
+        }
+      },
+      {
+        "id": "pos",
+        "layout": "default",
+        "category": { "en": "RETAIL TECHNOLOGY", "id": "TEKNOLOGI RITEL" },
+        "title": { "en": "Point of Sale System", "id": "Sistem Point of Sale" },
+        "text": { "en": "Retail operations concept connecting transactions, inventory, and hardware workflows.", "id": "Konsep operasional ritel yang menghubungkan transaksi, inventaris, dan perangkat keras." },
+        "detail": { "en": "A retail technology concept connecting inventory management, transaction processing, and hardware workflows.", "id": "Konsep teknologi ritel yang menghubungkan manajemen inventaris, pemrosesan transaksi, dan alur kerja perangkat keras." },
+        "type": { "en": "Retail point of sale system", "id": "Sistem point of sale ritel" },
+        "tech": ["Laravel", "Vue.js", "MySQL"],
+        "visual": { "type": "pos", "label": { "en": "RETAIL / 004", "id": "RITEL / 004" } }
+      },
+      {
+        "id": "automation",
+        "layout": "wide",
+        "category": { "en": "AUTOMATION / DATA ENGINEERING", "id": "OTOMATISASI / REKAYASA DATA" },
+        "title": { "en": "Web Scraping &amp; Data Automation", "id": "Otomatisasi Web Scraping &amp; Data" },
+        "text": { "en": "Automated collection and processing pipeline for structured data from dynamic sources.", "id": "Alur pengumpulan dan pemrosesan data terstruktur dari berbagai sumber web dinamis." },
+        "detail": { "en": "An automated data collection concept for handling dynamic websites and processing structured data.", "id": "Konsep pengumpulan data otomatis dari situs web dinamis dan pemrosesan data terstruktur." },
+        "type": { "en": "Data collection and processing", "id": "Pengumpulan dan pemrosesan data" },
+        "tech": ["Python", "FastAPI", "PostgreSQL"],
+        "visual": { "type": "data", "label": { "en": "AUTOMATION / 005", "id": "OTOMATISASI / 005" } }
+      }
+    ]
+  },
+  "tools": {
+    "kicker": {
+      "index": "04",
+      "label": { "en": "TOOLKIT", "id": "TOOLKIT" },
+      "note": { "en": "TOOLS I WORK WITH", "id": "TEKNOLOGI YANG DIGUNAKAN" }
+    },
+    "title": {
+      "en": "Right tool.<br><span>Thoughtful use.</span>",
+      "id": "Teknologi yang tepat.<br><span>Digunakan dengan cermat.</span>"
+    },
+    "intro": {
+      "en": "Technology choices follow the problem, the team, and the long-term needs of the product.",
+      "id": "Pilihan teknologi disesuaikan dengan masalah, tim, dan kebutuhan produk untuk jangka panjang."
+    },
+    "groups": [
+      {
+        "title": { "en": "BACKEND", "id": "BACKEND" },
+        "items": ["PHP", "Laravel", "Python", "FastAPI", "Node.js"]
+      },
+      {
+        "title": { "en": "FRONTEND", "id": "FRONTEND" },
+        "items": ["JavaScript", "TypeScript", "React", "Next.js", "Vue.js", "Svelte"]
+      },
+      {
+        "title": { "en": "MOBILE", "id": "MOBILE" },
+        "items": ["Flutter", "React Native"]
+      },
+      {
+        "title": { "en": "DATABASE", "id": "BASIS DATA" },
+        "items": ["PostgreSQL", "MySQL", "Redis", "SQLite", "SQL Server"]
+      },
+      {
+        "title": { "en": "INFRASTRUCTURE &amp; TOOLS", "id": "INFRASTRUKTUR &amp; TOOLS" },
+        "items": ["Docker", "Linux", "Nginx", "Git", "GitLab CI/CD"]
+      }
+    ],
+    "note": {
+      "en": "Technology list shown as a draft for Gama to confirm against actual project experience.",
+      "id": "Daftar teknologi ini masih berupa draf dan perlu dikonfirmasi sesuai pengalaman proyek Gama."
+    }
+  },
+  "experience": {
+    "kicker": {
+      "index": "05",
+      "label": { "en": "EXPERIENCE", "id": "PENGALAMAN" },
+      "note": { "en": "BUILT THROUGH REAL PROJECTS", "id": "DIBENTUK LEWAT PROYEK NYATA" }
+    },
+    "title": {
+      "en": "Experience<br>with <span>context.</span>",
+      "id": "Pengalaman<br>dengan <span>konteks.</span>"
+    },
+    "intro": {
+      "en": "More than five years solving practical software challenges across the product lifecycle.",
+      "id": "Lebih dari lima tahun menangani tantangan software praktis di berbagai tahap pengembangan produk."
+    },
+    "years": {
+      "value": "5",
+      "suffix": "+",
+      "label": { "en": "YEARS OF<br>DEVELOPMENT", "id": "TAHUN<br>PENGEMBANGAN" }
+    },
+    "items": [
+      {
+        "index": { "en": "01 / PRODUCT", "id": "01 / PRODUK" },
+        "title": { "en": "Business-oriented applications", "id": "Aplikasi berorientasi bisnis" },
+        "text": { "en": "Building systems that support real workflows, teams, and operational needs.", "id": "Membangun sistem yang mendukung alur kerja, tim, dan kebutuhan operasional nyata." }
+      },
+      {
+        "index": { "en": "02 / ENGINEERING", "id": "02 / REKAYASA" },
+        "title": { "en": "Full-stack development", "id": "Pengembangan full-stack" },
+        "text": { "en": "Bringing frontend interfaces, backend services, and data architecture together.", "id": "Menghubungkan antarmuka frontend, layanan backend, dan arsitektur data." }
+      },
+      {
+        "index": { "en": "03 / DELIVERY", "id": "03 / PENGIRIMAN" },
+        "title": { "en": "From design to deployment", "id": "Dari desain hingga deployment" },
+        "text": { "en": "Planning, integrating, deploying, and supporting software in production.", "id": "Merencanakan, mengintegrasikan, merilis, dan mendukung software di lingkungan produksi." }
+      },
+      {
+        "index": { "en": "04 / COLLABORATION", "id": "04 / KOLABORASI" },
+        "title": { "en": "Different teams, different needs", "id": "Tim dan kebutuhan yang beragam" },
+        "text": { "en": "Adapting technical decisions to the goals and constraints of each engagement.", "id": "Menyesuaikan keputusan teknis dengan tujuan dan batasan tiap kolaborasi." }
+      }
+    ],
+    "noteLabel": { "en": "PROFILE", "id": "PROFIL" },
+    "note": {
+      "en": "Company names, roles, and employment dates intentionally omitted pending verified details.",
+      "id": "Nama perusahaan, jabatan, dan tanggal kerja tidak dicantumkan sebelum detailnya terverifikasi."
+    }
+  },
+  "process": {
+    "kicker": {
+      "index": "06",
+      "label": { "en": "PROCESS", "id": "PROSES" },
+      "note": { "en": "FROM IDEA TO PRODUCTION", "id": "DARI IDE HINGGA PRODUKSI" }
+    },
+    "title": {
+      "en": "A clear path<br>to <span>good work.</span>",
+      "id": "Langkah jelas<br>menuju hasil <span>terbaik.</span>"
+    },
+    "intro": {
+      "en": "Collaborative, transparent, and focused on getting the important things right at every stage.",
+      "id": "Kolaboratif, transparan, dan berfokus pada hal yang paling penting di setiap tahap."
+    },
+    "steps": [
+      {
+        "icon": "⌕",
+        "title": { "en": "Discover", "id": "Pahami" },
+        "text": { "en": "Understand the business, goals, requirements, and challenges.", "id": "Pahami bisnis, tujuan, kebutuhan, dan tantangannya." },
+        "caption": { "en": "LISTEN / ALIGN", "id": "PAHAMI / SELARASKAN" }
+      },
+      {
+        "icon": "⌗",
+        "title": { "en": "Architect", "id": "Rancang" },
+        "text": { "en": "Shape the system architecture, database, and technical approach.", "id": "Susun arsitektur sistem, basis data, dan pendekatan teknis." },
+        "caption": { "en": "PLAN / DESIGN", "id": "RENCANAKAN / RANCANG" }
+      },
+      {
+        "icon": "⌘",
+        "title": { "en": "Develop", "id": "Kembangkan" },
+        "text": { "en": "Build a maintainable solution with professional engineering practices.", "id": "Bangun solusi yang mudah dirawat dengan praktik rekayasa profesional." },
+        "caption": { "en": "BUILD / REFINE", "id": "BANGUN / SEMPURNAKAN" }
+      },
+      {
+        "icon": "↗",
+        "title": { "en": "Deliver", "id": "Serahkan" },
+        "text": { "en": "Test, deploy, document, and support the completed solution.", "id": "Uji, rilis, dokumentasikan, dan dukung solusi yang telah selesai." },
+        "caption": { "en": "SHIP / SUPPORT", "id": "RILIS / DUKUNG" }
+      }
+    ]
+  },
+  "contact": {
+    "kicker": {
+      "index": "07",
+      "label": { "en": "CONTACT", "id": "KONTAK" },
+      "note": { "en": "YOUR NEXT STEP", "id": "LANGKAH BERIKUTNYA" }
+    },
+    "status": { "en": "OPEN TO THE RIGHT COLLABORATION", "id": "TERBUKA UNTUK KOLABORASI YANG TEPAT" },
+    "title": {
+      "en": "Have a project<br>in <span>mind?</span>",
+      "id": "Punya proyek<br>yang ingin <span>dibuat?</span>"
+    },
+    "intro": {
+      "en": "Whether you need a custom application, a business platform, or a reliable development partner, I’d love to hear about your ideas.",
+      "id": "Butuh aplikasi khusus, platform bisnis, atau rekan pengembangan yang bisa diandalkan? Ceritakan ide Anda."
+    },
+    "cta": {
+      "href": "mailto:your.email@example.com?subject=Project%20inquiry",
+      "label": { "en": "Start a conversation", "id": "Mulai percakapan" }
+    },
+    "directLine": { "en": "DIRECT LINE", "id": "KONTAK LANGSUNG" },
+    "items": [
+      {
+        "label": { "en": "EMAIL", "id": "EMAIL" },
+        "value": { "en": "your.email@example.com", "id": "your.email@example.com" },
+        "href": "mailto:your.email@example.com"
+      },
+      {
+        "label": { "en": "WHATSAPP", "id": "WHATSAPP" },
+        "value": { "en": "Details coming soon", "id": "Detail segera tersedia" }
+      },
+      {
+        "label": { "en": "LINKEDIN", "id": "LINKEDIN" },
+        "value": { "en": "Profile coming soon", "id": "Profil segera tersedia" }
+      },
+      {
+        "label": { "en": "GITHUB", "id": "GITHUB" },
+        "value": { "en": "Profile coming soon", "id": "Profil segera tersedia" }
+      }
+    ],
+    "noteLabel": { "en": "CONTACT", "id": "KONTAK" },
+    "note": {
+      "en": "Replace sample email and add verified profile links before launch.",
+      "id": "Ganti alamat email contoh dan tambahkan tautan profil yang terverifikasi sebelum situs diluncurkan."
+    }
+  },
+  "footer": {
+    "intro": {
+      "en": "Independent Software Developer<br>Building thoughtful software for real-world problems.",
+      "id": "Software Developer Independen<br>Membangun software yang bermanfaat untuk kebutuhan nyata."
+    },
+    "backTop": { "en": "BACK TO TOP", "id": "KEMBALI KE ATAS" },
+    "made": { "en": "MADE WITH CARE IN INDONESIA", "id": "DIBUAT DENGAN SEPENUH HATI DI INDONESIA" },
+    "rights": { "en": "ALL RIGHTS RESERVED.", "id": "HAK CIPTA DILINDUNGI." }
+  }
+}

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0c0a">
+  <meta name="description" content="Gama is an independent software developer building thoughtful, reliable digital solutions for real business problems.">
+  <meta property="og:title" content="Gama — Independent Software Developer">
+  <meta property="og:description" content="Building digital solutions that move businesses forward.">
+  <meta property="og:type" content="website">
+  <title>Gama — Independent Software Developer</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>try{var t=localStorage.getItem('gama-theme');document.documentElement.dataset.theme=t==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}</script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="ambient" aria-hidden="true"><span class="orb orb-a"></span><span class="orb orb-b"></span><span class="orb orb-c"></span></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <a class="wordmark" href="#top" aria-label="Gama, home"><img class="wordmark-logo" src="assets/logo-tile.png" alt="" width="34" height="34"><span class="wordmark-text">GAMA<span class="wordmark-dot">.</span></span></a>
+    <button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false" title="Switch color theme"><span aria-hidden="true">◐</span></button>
+    <button class="language-toggle" type="button" aria-label="Ganti bahasa ke Bahasa Indonesia" title="Change language">ID</button>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu"><span></span><span></span></button>
+    <nav id="primary-nav" class="nav" aria-label="Main navigation"></nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section-wrap" id="hero"></section>
+    <div class="marquee-band" id="marquee" aria-hidden="true"></div>
+    <section class="intro-band"><div class="section-wrap intro-inner" id="intro"></div></section>
+    <section class="section section-wrap about" id="about"></section>
+    <section class="section expertise-section" id="expertise"></section>
+    <section class="section section-wrap projects-section" id="projects"></section>
+    <section class="tools-section"><div class="section-wrap tools-wrap" id="tools"></div></section>
+    <section class="section section-wrap experience-section" id="experience"></section>
+    <section class="process-section" id="process"><div class="section-wrap" id="process-inner"></div></section>
+    <section class="contact-section" id="contact"><div class="section-wrap contact-wrap" id="contact-inner"></div></section>
+  </main>
+
+  <footer class="footer" id="footer"></footer>
+
+  <dialog class="case-modal" aria-labelledby="modal-title">
+    <button class="modal-close" aria-label="Close project details">×</button>
+    <span class="eyebrow" id="modal-category"></span>
+    <h2 id="modal-title"></h2>
+    <p id="modal-description"></p>
+    <div class="modal-meta">
+      <span id="modal-type-label">PROJECT TYPE</span><b id="modal-type"></b>
+      <span id="modal-tech-label">TECHNOLOGY</span><b id="modal-tech"></b>
+      <span id="modal-details-label">DETAILS</span><b id="modal-placeholder">Placeholder concept — project facts require verification.</b>
+    </div>
+  </dialog>
+
+  <div class="data-error" id="data-error" hidden>
+    <div class="data-error-card">
+      <span class="eyebrow">DATA ERROR</span>
+      <h2>Content could not be loaded</h2>
+      <p>Make sure <code>data/content.json</code> exists and is reachable. If you are opening this file directly, run a local server first:</p>
+      <pre><code>python3 -m http.server</code></pre>
+      <p>Then open <code>http://localhost:8000</code> — or load the data file manually:</p>
+      <label class="button button-dark data-error-pick">Choose content.json<input id="data-file" type="file" accept=".json,application/json" hidden></label>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
