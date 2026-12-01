@@ -406,15 +406,15 @@
       "id": "Butuh aplikasi khusus, platform bisnis, atau rekan pengembangan yang bisa diandalkan? Ceritakan ide Anda."
     },
     "cta": {
-      "href": "mailto:your.email@example.com?subject=Project%20inquiry",
+      "href": "mailto:gamatechnology96@gmail.com?subject=Project%20inquiry",
       "label": { "en": "Start a conversation", "id": "Mulai percakapan" }
     },
     "directLine": { "en": "DIRECT LINE", "id": "KONTAK LANGSUNG" },
     "items": [
       {
         "label": { "en": "EMAIL", "id": "EMAIL" },
-        "value": { "en": "your.email@example.com", "id": "your.email@example.com" },
-        "href": "mailto:your.email@example.com"
+        "value": { "en": "gamatechnology96@gmail.com", "id": "gamatechnology96@gmail.com" },
+        "href": "mailto:gamatechnology96@gmail.com"
       },
       {
         "label": { "en": "WHATSAPP", "id": "WHATSAPP" },
